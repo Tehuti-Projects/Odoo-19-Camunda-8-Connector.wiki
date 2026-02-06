@@ -1,5 +1,3 @@
-# Troubleshooting
-
 Common issues and solutions for the Odoo Connector.
 
 ## Authentication Errors
