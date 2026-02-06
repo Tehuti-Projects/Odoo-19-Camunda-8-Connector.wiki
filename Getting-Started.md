@@ -1,5 +1,3 @@
-# Getting Started
-
 This guide will help you install and configure the Camunda Odoo Connector.
 
 ## Prerequisites
