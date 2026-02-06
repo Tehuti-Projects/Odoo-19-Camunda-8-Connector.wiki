@@ -1,5 +1,3 @@
-# Inbound Connector
-
 The Inbound Connector allows Odoo to trigger Camunda workflows via webhooks or polling.
 
 ## Modes
