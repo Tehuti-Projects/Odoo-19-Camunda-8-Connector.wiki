@@ -1,5 +1,3 @@
-# Outbound Connector
-
 The Outbound Connector allows you to perform operations on Odoo from your Camunda workflows.
 
 ## Authentication
