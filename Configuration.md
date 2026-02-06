@@ -1,5 +1,3 @@
-# Configuration
-
 Detailed configuration options for the Odoo Connector.
 
 ## Secrets Management
